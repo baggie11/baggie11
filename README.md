@@ -1,102 +1,195 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0%3A1A1B27%2C100%3ABF91F3&height=199&section=header&text=Bagavati%20Narayanan&fontSize=50&fontColor=70A5FD&fontAlignY=50&animation=fadeIn" width="100%" alt="Header banner" />
+![Header](https://capsule-render.vercel.app/api?type=rect&color=0%3AD5FF45%2C100%3AD5FF45&height=180&section=header&text=BAGAVATI%20NARAYANAN&fontSize=42&fontColor=171717&fontAlignY=50&animation=fadeIn)
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Playfair%20Display&weight=500&size=24&pause=1000&color=10B981&center=true&vCenter=true&width=600&height=53&lines=Full-stack%20developer;Building%20things%20for%20the%20web;Always%20learning" alt="Typing SVG" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=baggie11&label=Profile%20views&color=0e75b6&style=flat" alt="baggie11" />
-</p>
+### SOFTWARE ENGINEER · AI/ML · BACKEND SYSTEMS
 
-## About Me
+Building intelligent applications and scalable systems.
 
-Software Engineer passionate about building scalable systems and intelligent applications, with interests in backend engineering and AI.
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISIT-171717?style=for-the-badge&labelColor=D5FF45)](https://portfolio-website-kappa-five-96.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GITHUB-EXPLORE-171717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/baggie11)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-171717?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bagavati-narayanan-98484b292/)
 
-- 💬 Ask me about **LLMs, Distributed Systems, RL**
+![Profile Views](https://komarev.com/ghpvc/?username=baggie11&label=PROFILE+VIEWS&color=D5FF45&labelColor=171717&style=flat)
 
-## Featured Projects
-## 🚀 Featured Projects
+</div>
+
+---
+
+## `01` / ABOUT ME
+
+I'm a software engineering student interested in building systems that solve real-world problems.
+
+My interests lie at the intersection of **AI Engineering, Backend Development, and Distributed Systems**.
+
+- Building applications powered by LLMs and Generative AI.
+- Exploring scalable backend architectures and infrastructure.
+- Interested in system design, intelligent agents, and reinforcement learning.
+- Constantly experimenting, building, and learning.
+
+**Currently exploring:** LLM Engineering · Distributed Systems · AI Infrastructure
+
+---
+
+## `02` / FEATURED PROJECTS
+
+<div align="center">
+
+### SELECTED WORK — 2026
+
+</div>
 
 <table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/baggie11/Ask_your_Bookmarks">
-        <img src="https://opengraph.githubassets.com/1/baggie11/Ask_your_Bookmarks" width="100%" alt="Ask Your Bookmarks"/>
-      </a>
-      <br/>
-      <strong>Ask Your Bookmarks</strong>
-      <br/>
-      Semantic search for your saved browser bookmarks using AI.
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/baggie11/virtual-photobooth">
-        <img src="https://opengraph.githubassets.com/1/baggie11/virtual-photobooth" width="100%" alt="Virtual Photobooth"/>
-      </a>
-      <br/>
-      <strong>Virtual Photobooth</strong>
-      <br/>
-      A virtual photo experience powered by neural style transfer.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a >
-        <img src="https://opengraph.githubassets.com/1/CrystalFireSword/Anchor" width="100%" alt="Anchor"/>
-      </a>
-      <br/>
-      <strong>Anchor</strong>
-      <br/>
-     Anchor is an automated deployment platform designed to orchestrate application builds and deployments.
-    </td>
-    <td width="50%" align="center">
-      <a">
-        <img src="https://opengraph.githubassets.com/1/baggie11/Quiz_App" width="100%" alt="QuizVision"/>
-      </a>
-      <br/>
-      <strong>QuizVision</strong>
-      <br/>
-      Quiz Vision is an interactive quiz platform featuring real-time conversational voice agents. The system enables hosts and instructors to design custom quiz sessions and allows participants to complete quizzes using natural spoken voice interactions powered by real-time speech recognition, language models, and text-to-speech synthesis.
+<tr>
+<td width="50%" valign="top">
 
+### 🟩 ANCHOR
 
-    </td>
-  </tr>
+[![Anchor](https://opengraph.githubassets.com/1/CrystalFireSword/Anchor)](https://github.com/CrystalFireSword/Anchor)
+
+**Automated Deployment Platform**
+
+An automated deployment platform designed to orchestrate application builds and deployments.
+
+`Infrastructure` `Backend` `DevOps`
+
+[VIEW REPOSITORY ↗](https://github.com/CrystalFireSword/Anchor)
+
+</td>
+<td width="50%" valign="top">
+
+### 🟪 VIDEO DUBBING PIPELINE
+
+<!-- Replace VIDEO_DUBBING_REPO with your actual GitHub repository URL when available. -->
+
+**Multilingual Video Processing System**
+
+A video dubbing pipeline that automates transcription, translation, speech synthesis, audio synchronization, and quality assurance.
+
+`Python` `FastAPI` `RabbitMQ` `FFmpeg` `PostgreSQL`
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🟨 QUIZVISION
+
+[![QuizVision](https://opengraph.githubassets.com/1/baggie11/Quiz_App)](https://github.com/baggie11/Quiz_App)
+
+**Conversational Voice AI Quiz Platform**
+
+An interactive quiz platform featuring real-time conversational voice agents, speech recognition, LLM-powered reasoning, and text-to-speech.
+
+`Python` `Pipecat` `React` `Gemini` `Supabase`
+
+[VIEW REPOSITORY ↗](https://github.com/baggie11/Quiz_App)
+
+</td>
+<td width="50%" valign="top">
+
+### 🟥 ASK YOUR BOOKMARKS
+
+[![Ask Your Bookmarks](https://opengraph.githubassets.com/1/baggie11/Ask_your_Bookmarks)](https://github.com/baggie11/Ask_your_Bookmarks)
+
+**AI-Powered Bookmark Search**
+
+A semantic search application that lets users retrieve relevant information from saved browser bookmarks using embeddings and LLM-powered retrieval.
+
+`Python` `FastAPI` `FAISS` `LangChain`
+
+[VIEW REPOSITORY ↗](https://github.com/baggie11/Ask_your_Bookmarks)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🟦 VIRTUAL PHOTOBOOTH
+
+[![Virtual Photobooth](https://opengraph.githubassets.com/1/baggie11/virtual-photobooth)](https://github.com/baggie11/virtual-photobooth)
+
+**Neural Style Transfer**
+
+A virtual photography experience that applies artistic styles to images using deep learning.
+
+`Python` `PyTorch` `Flask` `Vue`
+
+[VIEW REPOSITORY ↗](https://github.com/baggie11/virtual-photobooth)
+
+</td>
+<td width="50%" valign="top">
+
+### MORE EXPERIMENTS
+
+Exploring ideas across AI, developer tooling, and software infrastructure.
+
+Check out my other repositories for experiments, prototypes, and open-source contributions.
+
+[EXPLORE ALL REPOSITORIES ↗](https://github.com/baggie11?tab=repositories)
+
+</td>
+</tr>
 </table>
 
-## Connect with me
+---
 
-<p align="left">
-  <a href="https://portfolio-website-kappa-five-96.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-10B981?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-</p>
+## `03` / TECH STACK
 
-## Tech Stack
+<div align="center">
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=js,python,java,ts,go,angular,nextjs,react,tailwind,nodejs,express,postgres,mysql,firebase,git,docker,aws,postman,figma&perline=10" alt="Tech stack" />
-</p>
+### LANGUAGES
 
-## GitHub Stats
+![Languages](https://skillicons.dev/icons?i=python,java,js,ts,go)
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=baggie11&show_icons=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=10B981&border_color=30363D&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=baggie11&layout=compact&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=10B981&border_color=30363D&hide_border=true" alt="Top languages" />
-</p>
+### AI / ML & BACKEND
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=baggie11&background=0D1117&border=30363D&stroke=30363D&ring=10B981&fire=10B981&currStreakLabel=10B981&currStreakNum=58A6FF&sideNums=58A6FF&sideLabels=C9D1D9&dates=C9D1D9&hide_border=true" alt="GitHub streak" />
-</p>
+![Backend](https://skillicons.dev/icons?i=fastapi,flask,django,nodejs,express)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Stars-C%20%C2%B7%202-8B949E?style=for-the-badge&labelColor=0D1117&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzhCOTQ5RSI%2BPHBhdGggZD0iTTcgMmgxMHYyaDR2M2E1IDUgMCAwIDEtNC40IDUgNSA1IDAgMCAxLTMuNiAzLjlWMThoM3YySDh2LTJoM3YtMi4xQTUgNSAwIDAgMSA3LjQgMTIgNSA1IDAgMCAxIDMgN1Y0aDRWMnpNNSA2djFhMyAzIDAgMCAwIDIgMi44VjZINXptMTIgMHYzLjhBMyAzIDAgMCAwIDE5IDdWNmgtMnoiLz48cmVjdCB4PSI2IiB5PSIyMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Stars trophy: C" />
-  <img src="https://img.shields.io/badge/Commits-AAA%20%C2%B7%20572-B8C4D6?style=for-the-badge&labelColor=0D1117&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0I4QzRENiI%2BPHBhdGggZD0iTTcgMmgxMHYyaDR2M2E1IDUgMCAwIDEtNC40IDUgNSA1IDAgMCAxLTMuNiAzLjlWMThoM3YySDh2LTJoM3YtMi4xQTUgNSAwIDAgMSA3LjQgMTIgNSA1IDAgMCAxIDMgN1Y0aDRWMnpNNSA2djFhMyAzIDAgMCAwIDIgMi44VjZINXptMTIgMHYzLjhBMyAzIDAgMCAwIDE5IDdWNmgtMnoiLz48cmVjdCB4PSI2IiB5PSIyMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Commits trophy: AAA" />
-  <img src="https://img.shields.io/badge/Pull%20Requests-C%20%C2%B7%208-8B949E?style=for-the-badge&labelColor=0D1117&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzhCOTQ5RSI%2BPHBhdGggZD0iTTcgMmgxMHYyaDR2M2E1IDUgMCAwIDEtNC40IDUgNSA1IDAgMCAxLTMuNiAzLjlWMThoM3YySDh2LTJoM3YtMi4xQTUgNSAwIDAgMSA3LjQgMTIgNSA1IDAgMCAxIDMgN1Y0aDRWMnpNNSA2djFhMyAzIDAgMCAwIDIgMi44VjZINXptMTIgMHYzLjhBMyAzIDAgMCAwIDE5IDdWNmgtMnoiLz48cmVjdCB4PSI2IiB5PSIyMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Pull Requests trophy: C" />
-  <img src="https://img.shields.io/badge/Issues-C%20%C2%B7%201-8B949E?style=for-the-badge&labelColor=0D1117&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzhCOTQ5RSI%2BPHBhdGggZD0iTTcgMmgxMHYyaDR2M2E1IDUgMCAwIDEtNC40IDUgNSA1IDAgMCAxLTMuNiAzLjlWMThoM3YySDh2LTJoM3YtMi4xQTUgNSAwIDAgMSA3LjQgMTIgNSA1IDAgMCAxIDMgN1Y0aDRWMnpNNSA2djFhMyAzIDAgMCAwIDIgMi44VjZINXptMTIgMHYzLjhBMyAzIDAgMCAwIDE5IDdWNmgtMnoiLz48cmVjdCB4PSI2IiB5PSIyMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Issues trophy: C" />
-  <img src="https://img.shields.io/badge/Followers-A%20%C2%B7%2033-B8C4D6?style=for-the-badge&labelColor=0D1117&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0I4QzRENiI%2BPHBhdGggZD0iTTcgMmgxMHYyaDR2M2E1IDUgMCAwIDEtNC40IDUgNSA1IDAgMCAxLTMuNiAzLjlWMThoM3YySDh2LTJoM3YtMi4xQTUgNSAwIDAgMSA3LjQgMTIgNSA1IDAgMCAxIDMgN1Y0aDRWMnpNNSA2djFhMyAzIDAgMCAwIDIgMi44VjZINXptMTIgMHYzLjhBMyAzIDAgMCAwIDE5IDdWNmgtMnoiLz48cmVjdCB4PSI2IiB5PSIyMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Followers trophy: A" />
-  <img src="https://img.shields.io/badge/Repositories-SSS%20%C2%B7%2055-F5C542?style=for-the-badge&labelColor=0D1117&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0Y1QzU0MiI%2BPHBhdGggZD0iTTcgMmgxMHYyaDR2M2E1IDUgMCAwIDEtNC40IDUgNSA1IDAgMCAxLTMuNiAzLjlWMThoM3YySDh2LTJoM3YtMi4xQTUgNSAwIDAgMSA3LjQgMTIgNSA1IDAgMCAxIDMgN1Y0aDRWMnpNNSA2djFhMyAzIDAgMCAwIDIgMi44VjZINXptMTIgMHYzLjhBMyAzIDAgMCAwIDE5IDdWNmgtMnoiLz48cmVjdCB4PSI2IiB5PSIyMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Repositories trophy: SSS" />
-  <img src="https://img.shields.io/badge/Experience-A%20%C2%B7%202%20yr-B8C4D6?style=for-the-badge&labelColor=0D1117&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0I4QzRENiI%2BPHBhdGggZD0iTTcgMmgxMHYyaDR2M2E1IDUgMCAwIDEtNC40IDUgNSA1IDAgMCAxLTMuNiAzLjlWMThoM3YySDh2LTJoM3YtMi4xQTUgNSAwIDAgMSA3LjQgMTIgNSA1IDAgMCAxIDMgN1Y0aDRWMnpNNSA2djFhMyAzIDAgMCAwIDIgMi44VjZINXptMTIgMHYzLjhBMyAzIDAgMCAwIDE5IDdWNmgtMnoiLz48cmVjdCB4PSI2IiB5PSIyMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Experience trophy: A" />
-</p>
+### FRONTEND & DATABASES
 
-## Contribution Activity
+![Frontend](https://skillicons.dev/icons?i=react,nextjs,angular,tailwind,postgres,mysql,mongodb,firebase)
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/baggie11/baggie11/output/github-snake.svg" alt="Contribution snake" />
-</p>
+### TOOLS & INFRASTRUCTURE
+
+![Tools](https://skillicons.dev/icons?i=docker,aws,git,github,postman,figma)
+
+</div>
+
+---
+
+## `04` / GITHUB ACTIVITY
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=baggie11&show_icons=true&bg_color=F5F0E6&title_color=171717&text_color=171717&icon_color=171717&border_color=171717&border_radius=0&hide_border=false" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=baggie11&layout=compact&bg_color=F5F0E6&title_color=171717&text_color=171717&border_color=171717&border_radius=0&hide_border=false" />
+
+<img src="https://streak-stats.demolab.com?user=baggie11&background=F5F0E6&border=171717&stroke=171717&ring=171717&fire=FF6B6B&currStreakLabel=171717&currStreakNum=171717&sideNums=171717&sideLabels=171717&dates=555555&border_radius=0" />
+
+</div>
+
+---
+
+## `05` / CONTRIBUTION GRAPH
+
+<div align="center">
+
+![Contribution Snake](https://raw.githubusercontent.com/baggie11/baggie11/output/github-snake.svg)
+
+</div>
+
+---
+
+<div align="center">
+
+### BUILD. BREAK. LEARN. REPEAT.
+
+**OPEN TO BUILDING INTERESTING THINGS.**
+
+[PORTFOLIO](https://portfolio-website-kappa-five-96.vercel.app/) · [LINKEDIN](https://www.linkedin.com/in/bagavati-narayanan-98484b292/) · [GITHUB](https://github.com/baggie11)
+
+</div>
