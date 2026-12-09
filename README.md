@@ -6,7 +6,7 @@
 
 Building intelligent applications and scalable systems.
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISIT-171717?style=for-the-badge&labelColor=D5FF45)](https://portfolio-website-kappa-five-96.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISIT-171717?style=for-the-badge&labelColor=D5FF45)](https://bagavati-narayanan-portfolio.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GITHUB-EXPLORE-171717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/baggie11)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-171717?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bagavati-narayanan-98484b292/)
 
@@ -37,102 +37,104 @@ My interests lie at the intersection of **AI Engineering, Backend Development, a
 
 ### SELECTED WORK — 2026
 
+*Building intelligent applications. Engineering scalable systems.*
+
 </div>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" bgcolor="#D5FF45">
 
-### 🟩 ANCHOR
+<h3>01. ANCHOR ↗</h3>
 
-[![Anchor](https://opengraph.githubassets.com/1/CrystalFireSword/Anchor)](https://github.com/CrystalFireSword/Anchor)
+**INFRASTRUCTURE / DEVOPS**
 
-**Automated Deployment Platform**
+### Automated Deployment Platform
 
 An automated deployment platform designed to orchestrate application builds and deployments.
 
-`Infrastructure` `Backend` `DevOps`
-
-[VIEW REPOSITORY ↗](https://github.com/CrystalFireSword/Anchor)
+`BACKEND` `DEVOPS` `INFRASTRUCTURE`
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" bgcolor="#B9A0FF">
 
-### 🟪 VIDEO DUBBING PIPELINE
+<h3>02. VIDEO DUBBING ↗</h3>
 
-<!-- Replace VIDEO_DUBBING_REPO with your actual GitHub repository URL when available. -->
+**AI / MEDIA INFRASTRUCTURE**
 
-**Multilingual Video Processing System**
+### Multilingual Video Pipeline
 
-A video dubbing pipeline that automates transcription, translation, speech synthesis, audio synchronization, and quality assurance.
+A distributed video processing pipeline automating transcription, translation, speech synthesis, audio synchronization, and quality assurance.
 
-`Python` `FastAPI` `RabbitMQ` `FFmpeg` `PostgreSQL`
+`PYTHON` `FASTAPI` `RABBITMQ` `FFMPEG` `POSTGRESQL`
 
 </td>
 </tr>
 
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" bgcolor="#FF9F9F">
 
-### 🟨 QUIZVISION
+<h3>03. QUIZVISION ↗</h3>
 
-[![QuizVision](https://opengraph.githubassets.com/1/baggie11/Quiz_App)](https://github.com/baggie11/Quiz_App)
+**VOICE AI / REAL-TIME SYSTEMS**
 
-**Conversational Voice AI Quiz Platform**
+### Conversational Voice AI Quiz
 
 An interactive quiz platform featuring real-time conversational voice agents, speech recognition, LLM-powered reasoning, and text-to-speech.
 
-`Python` `Pipecat` `React` `Gemini` `Supabase`
-
-[VIEW REPOSITORY ↗](https://github.com/baggie11/Quiz_App)
+`PIPECAT` `REACT` `GEMINI` `SUPABASE`
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" bgcolor="#FFD166">
 
-### 🟥 ASK YOUR BOOKMARKS
+<h3>04. BOOKMARK AI ↗</h3>
 
-[![Ask Your Bookmarks](https://opengraph.githubassets.com/1/baggie11/Ask_your_Bookmarks)](https://github.com/baggie11/Ask_your_Bookmarks)
+**GENERATIVE AI / INFORMATION RETRIEVAL**
 
-**AI-Powered Bookmark Search**
+### Semantic Bookmark Search
 
-A semantic search application that lets users retrieve relevant information from saved browser bookmarks using embeddings and LLM-powered retrieval.
+A semantic search application that retrieves relevant information from saved browser bookmarks using embeddings and LLM-powered retrieval.
 
-`Python` `FastAPI` `FAISS` `LangChain`
-
-[VIEW REPOSITORY ↗](https://github.com/baggie11/Ask_your_Bookmarks)
+`PYTHON` `FAISS` `LANGCHAIN` `FASTAPI`
 
 </td>
 </tr>
 
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" bgcolor="#8BD3F7">
 
-### 🟦 VIRTUAL PHOTOBOOTH
+<h3>05. VIRTUAL PHOTOBOOTH ↗</h3>
 
-[![Virtual Photobooth](https://opengraph.githubassets.com/1/baggie11/virtual-photobooth)](https://github.com/baggie11/virtual-photobooth)
+**COMPUTER VISION / DEEP LEARNING**
 
-**Neural Style Transfer**
+### Neural Style Transfer
 
-A virtual photography experience that applies artistic styles to images using deep learning.
+An interactive photography experience that applies artistic styles to images using deep learning.
 
-`Python` `PyTorch` `Flask` `Vue`
-
-[VIEW REPOSITORY ↗](https://github.com/baggie11/virtual-photobooth)
+`PYTORCH` `FLASK` `VUE`
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" bgcolor="#FFFFFF">
 
-### MORE EXPERIMENTS
+<h3>06. MORE BUILDS_</h3>
 
-Exploring ideas across AI, developer tooling, and software infrastructure.
+**EXPERIMENTS / OPEN SOURCE**
 
-Check out my other repositories for experiments, prototypes, and open-source contributions.
+### Beyond the Featured Work
 
-[EXPLORE ALL REPOSITORIES ↗](https://github.com/baggie11?tab=repositories)
+Exploring ideas across AI, developer tooling, software infrastructure, and open-source engineering.
+
+`BUILD` `EXPERIMENT` `CONTRIBUTE`
 
 </td>
 </tr>
 </table>
+
+<div align="center">
+
+**BUILDING THINGS THAT MATTER. ◼**
+
+</div>
 
 ---
 
@@ -190,6 +192,6 @@ Check out my other repositories for experiments, prototypes, and open-source con
 
 **OPEN TO BUILDING INTERESTING THINGS.**
 
-[PORTFOLIO](https://portfolio-website-kappa-five-96.vercel.app/) · [LINKEDIN](https://www.linkedin.com/in/bagavati-narayanan-98484b292/) · [GITHUB](https://github.com/baggie11)
+[PORTFOLIO](https://bagavati-narayanan-portfolio.vercel.app/) · [LINKEDIN](https://www.linkedin.com/in/bagavati-narayanan-98484b292/) · [GITHUB](https://github.com/baggie11)
 
 </div>
